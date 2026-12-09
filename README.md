@@ -58,10 +58,3 @@ student at **42 İstanbul**. I enjoy building systems where code controls real h
 | [**ft_printf**](https://github.com/Kaan-Kocc/Printf-42) | C | A variadic re-implementation of `printf` |
 | [**get_next_line**](https://github.com/Kaan-Kocc/Get_next_line-42) | C | Reads a file line by line from a file descriptor |
 | [**push_swap**](https://github.com/Kaan-Kocc/Push_swap-42) | C | Sorting with two stacks: four strategies from O(n²) to O(n log n) |
-
-## GitHub stats
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Kaan-Kocc&show_icons=true&hide_border=true" alt="GitHub stats">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaan-Kocc&layout=compact&hide_border=true" alt="Top languages">
-</p>
