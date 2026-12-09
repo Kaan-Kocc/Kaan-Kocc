@@ -7,7 +7,7 @@
 *Building software that runs close to the hardware: C, embedded systems, automation and on-device AI.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kaan%20Ko%C3%A7-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaan-koç1/)
-[![Email](https://img.shields.io/badge/Email-kaan.koc%40istun.edu.tr-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:kaan.koc@istun.edu.tr)
+[![Email](https://img.shields.io/badge/Email-kaan.koc2004%40outlook.com-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:kaan.koc2004@outlook.com)
 ![Internship](https://img.shields.io/badge/Open%20to-Summer%202027%20Internship-2E8B57?style=for-the-badge)
 
 </div>
