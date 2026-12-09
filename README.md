@@ -22,6 +22,14 @@ control software for devices, drones, and tools that make everyday work easier.
 
 I am looking for a **summer 2027 internship** in software or embedded software development.
 
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| **Languages** | ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) |
+| **Embedded & tools** | ![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) |
+| **Engineering** | ![SolidWorks](https://img.shields.io/badge/SolidWorks-D71920?logo=dassaultsystemes&logoColor=white) ![Ansys](https://img.shields.io/badge/Ansys-FFB71B?logoColor=black) |
+
 ## Highlights
 
 | | |
@@ -69,14 +77,6 @@ Includes an IEEE-format paper.
 | [**ft_printf**](https://github.com/Kaan-Kocc/Printf-42) | C | A variadic re-implementation of `printf` |
 | [**get_next_line**](https://github.com/Kaan-Kocc/Get_next_line-42) | C | Reads a file line by line from any file descriptor |
 | [**push_swap**](https://github.com/Kaan-Kocc/Push_swap-42) | C | Sorting with two stacks: four strategies from O(n²) to O(n log n) |
-
-## Tech stack
-
-| Area | Tools |
-|---|---|
-| **Languages** | ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) |
-| **Embedded & tools** | ![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) |
-| **Engineering** | ![SolidWorks](https://img.shields.io/badge/SolidWorks-D71920?logo=dassaultsystemes&logoColor=white) ![Ansys](https://img.shields.io/badge/Ansys-FFB71B?logoColor=black) |
 
 ---
 
